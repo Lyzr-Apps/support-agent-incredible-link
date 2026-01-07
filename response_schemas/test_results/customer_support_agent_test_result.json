@@ -1,0 +1,22 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695df64032e7bb62a51c7ec1",
+  "test_message": "What can you help me with?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-07T05:59:37.709254",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message_content": "I'm here to assist you with any questions or issues you have. I can help with product information, troubleshooting, order details, account support, and general inquiries. If you have a specific question or need help with something in particular, please let me know and I'll do my best to assist you!",
+      "context_used": [],
+      "needs_human_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-15T08:34:08Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message_content\": \"I'm here to assist you with any questions or issues you have. I can help with product information, troubleshooting, order details, account support, and general inquiries. If you have a specific question or need help with something in particular, please let me know and I'll do my best to assist you!\",\n    \"context_used\": [],\n    \"needs_human_escalation\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-15T08:34:08Z\"\n  }\n}"
+}

@@ -1,0 +1,47 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695df64032e7bb62a51c7ec1",
+  "agent_purpose": "assistant",
+  "description": "Customer support chatbot that answers queries using website knowledge base while maintaining conversational context",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "message_content": "string",
+      "context_used": [
+        "any"
+      ],
+      "needs_human_escalation": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "message_content": "I'm here to assist you with any questions or issues you have. I can help with product information, troubleshooting, order details, account support, and general inquiries. If you have a specific question or need help with something in particular, please let me know and I'll do my best to assist you!",
+      "context_used": [],
+      "needs_human_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-15T08:34:08Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "message_content": "I'm here to assist you with any questions or issues you have. I can help with product information, troubleshooting, order details, account support, and general inquiries. If you have a specific question or need help with something in particular, please let me know and I'll do my best to assist you!",
+      "context_used": [],
+      "needs_human_escalation": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-15T08:34:08Z"
+    }
+  },
+  "test_timestamp": "2026-01-07T05:59:37.715138",
+  "test_passed": true
+}
